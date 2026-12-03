@@ -21,7 +21,39 @@
         "de": "",
         "en": ""
       }
-    }
+    },
+    "categories": [
+      {
+        "key": "xr",
+        "de": "Cross-Reality & VR",
+        "en": "Cross-reality & VR"
+      },
+      {
+        "key": "ki",
+        "de": "KI & Automation",
+        "en": "AI & automation"
+      },
+      {
+        "key": "lernen",
+        "de": "Lernen & Wissen",
+        "en": "Learning & knowledge"
+      },
+      {
+        "key": "mobile",
+        "de": "Mobile & Alltag",
+        "en": "Mobile & everyday life"
+      },
+      {
+        "key": "spiele",
+        "de": "Spiele & Gamification",
+        "en": "Games & gamification"
+      },
+      {
+        "key": "forschung",
+        "de": "Forschung: Paper & Thesis",
+        "en": "Research: papers & theses"
+      }
+    ]
   },
   "items": [
     {
@@ -150,7 +182,14 @@
             "src": "images/ba-app.png",
             "caption": "Iteration 2"
           }
-        ]
+        ],
+        "cta": "Lektion erkunden",
+        "short": "Lehrplattform UX/KI",
+        "term": {
+          "text": "Mediendidaktisches",
+          "word": "Mediendidaktik",
+          "def": "Teilgebiet der Pädagogik: Wie lassen sich Medien so gestalten, dass sie Lernen wirksam unterstützen?"
+        }
       },
       "en": {
         "title": "Interactive Learning Platform for UX and AI Guidelines",
@@ -271,7 +310,14 @@
             "src": "images/ba-app.png",
             "caption": "Iteration 2"
           }
-        ]
+        ],
+        "cta": "Explore the lesson",
+        "short": "UX/AI learning platform",
+        "term": {
+          "text": "media-didactic",
+          "word": "Media didactics",
+          "def": "A branch of education: how can media be designed so that they support learning effectively?"
+        }
       },
       "layout": "A",
       "evidenceImages": [
@@ -328,7 +374,22 @@
             "en": "UEQ questionnaire"
           }
         }
-      ]
+      ],
+      "categories": [
+        "ki",
+        "lernen",
+        "forschung"
+      ],
+      "doodles": {
+        "main": [
+          "do-dont-karten",
+          "doktorhut"
+        ],
+        "detail": [
+          "tafel-mit-und",
+          "buecherstapel"
+        ]
+      }
     },
     {
       "id": "paper-nordichi-2026",
@@ -337,7 +398,7 @@
       "text": "#f4ece4",
       "accent": "#c98a5e",
       "order": 2,
-      "cover": "images/nordichi-1.png",
+      "cover": "images/nordichi-1.webp",
       "gallery": [],
       "de": {
         "title": "A Qualitative User Study Investigating Designs to Reduce User Challenges in Cross-Reality Transitional Interfaces",
@@ -391,7 +452,18 @@
           }
         ],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Übergänge erkunden",
+        "short": "Cross-Reality-Feldstudie",
+        "term": {
+          "text": "AR & VR",
+          "word": "AR & VR",
+          "def": "Augmented Reality ergänzt die reale Umgebung um digitale Inhalte. Virtual Reality ersetzt sie vollständig durch eine virtuelle."
+        },
+        "line": {
+          "text": "Veröffentlicht bei der NordiCHI.",
+          "icon": "doc"
+        }
       },
       "en": {
         "title": "A Qualitative User Study Investigating Designs to Reduce User Challenges in Cross-Reality Transitional Interfaces",
@@ -445,9 +517,34 @@
           }
         ],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Explore the transitions",
+        "short": "Cross-reality field study",
+        "term": {
+          "text": "AR and VR",
+          "word": "AR & VR",
+          "def": "Augmented reality adds digital content to the real surroundings. Virtual reality replaces them entirely with a virtual one."
+        },
+        "line": {
+          "text": "Published at NordiCHI.",
+          "icon": "doc"
+        }
       },
-      "layout": "B"
+      "layout": "B",
+      "categories": [
+        "xr",
+        "forschung"
+      ],
+      "doodles": {
+        "main": [
+          "vr-brille",
+          "fussspuren-in-den-wuerfel"
+        ],
+        "detail": [
+          "route-mit-uebergaengen",
+          "feldnotizen"
+        ]
+      }
     },
     {
       "id": "insulin-app",
@@ -539,7 +636,9 @@
             "src": "images/ingpsy-iteration-4.png",
             "caption": "Zweite High-Fidelity Version mit Feedback"
           }
-        ]
+        ],
+        "cta": "Befund ansehen",
+        "short": "Insulin-App"
       },
       "en": {
         "title": "Concept and Prototype of an AI-Supported Insulin Dosing App",
@@ -624,7 +723,9 @@
             "src": "images/ingpsy-iteration-4.png",
             "caption": "Second high-fidelity version with feedback"
           }
-        ]
+        ],
+        "cta": "Read the findings",
+        "short": "Insulin app"
       },
       "layout": "A",
       "productImages": [
@@ -658,7 +759,21 @@
             "en": "Interaction flows"
           }
         }
-      ]
+      ],
+      "categories": [
+        "ki",
+        "mobile"
+      ],
+      "doodles": {
+        "main": [
+          "insulin-pen",
+          "blutstropfen"
+        ],
+        "detail": [
+          "phone-mit-puls",
+          "stethoskop"
+        ]
+      }
     },
     {
       "id": "design-guidance-xr",
@@ -736,7 +851,14 @@
           }
         ],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Leitfaden aufschlagen",
+        "short": "Design Guidance (M.Sc.)",
+        "term": {
+          "text": "Co-Design-Studie",
+          "word": "Co-Design",
+          "def": "Fachleute oder spätere Nutzer gestalten aktiv mit, statt nur befragt zu werden."
+        }
       },
       "en": {
         "title": "Design Guidance for Cross-Reality Transitional Interfaces",
@@ -807,9 +929,30 @@
           }
         ],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Open the guide",
+        "short": "Design guidance (M.Sc.)",
+        "term": {
+          "text": "co-design study",
+          "word": "Co-design",
+          "def": "Experts or future users actively help shape the design instead of only being asked."
+        }
       },
-      "layout": "A"
+      "layout": "A",
+      "categories": [
+        "xr",
+        "forschung"
+      ],
+      "doodles": {
+        "main": [
+          "kompass",
+          "co-design-haftnotizen"
+        ],
+        "detail": [
+          "wegweiser",
+          "geodreieck-lineal"
+        ]
+      }
     },
     {
       "id": "automation-bias",
@@ -896,7 +1039,8 @@
           },
           {
             "value": "11 % vs. 9 %",
-            "label": "Negative Consultations"
+            "label": "Negative Consultations",
+            "def": "Wechsel von einer korrekten Entscheidung zu einer inkorrekten nach Systemnutzung."
           },
           {
             "value": "3.6 vs. 3.8",
@@ -912,7 +1056,14 @@
           }
         ],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Befunde prüfen",
+        "short": "Automation Bias",
+        "term": {
+          "text": "Automation Bias",
+          "word": "Automation Bias",
+          "def": "Tendenz, Computerausgaben als heuristischen Ersatz für aufmerksame Informationssuche und ‑verarbeitung übermäßig zu akzeptieren."
+        }
       },
       "en": {
         "title": "Comparative Study of Two Decision-Support Systems on Automation Bias",
@@ -992,7 +1143,8 @@
           },
           {
             "value": "11 % vs. 9 %",
-            "label": "Negative consultations"
+            "label": "Negative consultations",
+            "def": "A switch from a correct decision to an incorrect one after using the system."
           },
           {
             "value": "3.6 vs. 3.8",
@@ -1008,7 +1160,14 @@
           }
         ],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Check the findings",
+        "short": "Automation bias",
+        "term": {
+          "text": "automation bias",
+          "word": "Automation bias",
+          "def": "The tendency to over-accept computer output as a heuristic substitute for vigilant information seeking and processing."
+        }
       },
       "layout": "A",
       "productImages": [
@@ -1051,7 +1210,20 @@
             "en": "Scientific poster"
           }
         }
-      ]
+      ],
+      "categories": [
+        "ki"
+      ],
+      "doodles": {
+        "main": [
+          "lupe-ueber-haekchen",
+          "a-b-vergleich"
+        ],
+        "detail": [
+          "waage-mensch-maschine",
+          "genauer-hinsehen"
+        ]
+      }
     },
     {
       "id": "lernvideo-transkript",
@@ -1151,7 +1323,10 @@
             "src": "images/bpro-sketches-2.png",
             "caption": "Sketches: feinere Abläufe"
           }
-        ]
+        ],
+        "cta": "Kapitel öffnen",
+        "short": "Lernvideos & Transkripte",
+        "term": null
       },
       "en": {
         "title": "Interactive Coupling of Lecture Videos and Transcripts for Students",
@@ -1244,7 +1419,10 @@
             "src": "images/bpro-sketches-2.png",
             "caption": "Sketches: detailed flows"
           }
-        ]
+        ],
+        "cta": "Open the chapter",
+        "short": "Lecture videos & transcripts",
+        "term": null
       },
       "layout": "A",
       "productImages": [
@@ -1294,7 +1472,20 @@
             "en": "Comparison of the INTUI dimensions"
           }
         }
-      ]
+      ],
+      "categories": [
+        "lernen"
+      ],
+      "doodles": {
+        "main": [
+          "video-mit-untertitel",
+          "kopfhoerer"
+        ],
+        "detail": [
+          "filmstreifen",
+          "untertitel"
+        ]
+      }
     },
     {
       "id": "nui-fotocollage",
@@ -1349,7 +1540,9 @@
         "finding": "Sensomotorische Metaphern und Image Schemas lassen Systeme intuitiver wirken, besonders für technisch weniger versierte Menschen.",
         "evidence": [],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Gesten erkunden",
+        "short": "Cross-Device"
       },
       "en": {
         "title": "Seamless Cross-Device Collaboration Through Sensorimotor Metaphors",
@@ -1397,7 +1590,9 @@
         "finding": "Sensorimotor metaphors and image schemas make systems feel more intuitive, particularly for less technically confident people.",
         "evidence": [],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Explore the gestures",
+        "short": "Cross-device"
       },
       "layout": "A",
       "fanImages": [
@@ -1466,7 +1661,20 @@
             "en": "Poster (7/7)"
           }
         }
-      ]
+      ],
+      "categories": [
+        "mobile"
+      ],
+      "doodles": {
+        "main": [
+          "phone-laptop",
+          "wisch-geste"
+        ],
+        "detail": [
+          "tablet-phone",
+          "vernetzte-personen"
+        ]
+      }
     },
     {
       "id": "akku-guidelines",
@@ -1549,7 +1757,14 @@
           }
         ],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Sparpotenzial entdecken",
+        "short": "Energie-Guidelines",
+        "term": {
+          "text": "Nudges",
+          "word": "Nudge",
+          "def": "Subtile Anreize zur Beeinflussung des Verhaltens in vorhersehbarer Weise, ohne Verbote oder wirtschaftliche Anreize."
+        }
       },
       "en": {
         "title": "Design Guidelines for Energy-Efficient Smartphone Use",
@@ -1624,7 +1839,14 @@
           }
         ],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Find the savings",
+        "short": "Energy guidelines",
+        "term": {
+          "text": "nudges",
+          "word": "Nudge",
+          "def": "Subtle prompts that influence behaviour in a predictable way, without bans or economic incentives."
+        }
       },
       "productImages": [
         {
@@ -1634,7 +1856,20 @@
             "en": "Guidelines poster"
           }
         }
-      ]
+      ],
+      "categories": [
+        "mobile"
+      ],
+      "doodles": {
+        "main": [
+          "akku-fast-leer",
+          "blatt"
+        ],
+        "detail": [
+          "stecker",
+          "verbrauchsanzeige"
+        ]
+      }
     },
     {
       "id": "mobtis-praktikum",
@@ -1716,7 +1951,14 @@
             "src": "images/mobtis-2.png",
             "caption": "Transition Cues zwischen den Realitätsgraden"
           }
-        ]
+        ],
+        "cta": "Campus-Tag erleben",
+        "short": "Campus-Prototyp",
+        "term": {
+          "text": "AR und VR",
+          "word": "AR & VR",
+          "def": "Augmented Reality ergänzt die reale Umgebung um digitale Inhalte. Virtual Reality ersetzt sie vollständig durch eine virtuelle."
+        }
       },
       "en": {
         "title": "Mobile Cross-Reality Prototype for a Campus Day",
@@ -1791,7 +2033,14 @@
             "src": "images/mobtis-2.png",
             "caption": "Transition cues between degrees of reality"
           }
-        ]
+        ],
+        "cta": "Live the campus day",
+        "short": "Campus prototype",
+        "term": {
+          "text": "AR and VR",
+          "word": "AR & VR",
+          "def": "Augmented reality adds digital content to the real surroundings. Virtual reality replaces them entirely with a virtual one."
+        }
       },
       "layout": "A",
       "productImages": [
@@ -1825,7 +2074,20 @@
             "en": "Transition cue from reality to VR"
           }
         }
-      ]
+      ],
+      "categories": [
+        "xr"
+      ],
+      "doodles": {
+        "main": [
+          "campus-gebaeude-mit-uhr",
+          "phone-mit-ar-pin"
+        ],
+        "detail": [
+          "rucksack",
+          "karte-mit-ziel"
+        ]
+      }
     },
     {
       "id": "haltestellung",
@@ -1907,7 +2169,14 @@
             "src": "images/haltestellung-4.png",
             "caption": "Straßennetz als Level-Layout"
           }
-        ]
+        ],
+        "cta": "Strecke abfahren",
+        "short": "Haltestellung",
+        "term": null,
+        "line": {
+          "text": "Warten war nie spannender.",
+          "icon": "bus"
+        }
       },
       "en": {
         "title": "Haltestellung – A Location-Based Strategy Mobile Game",
@@ -1982,7 +2251,14 @@
             "src": "images/haltestellung-4.png",
             "caption": "Street network as level layout"
           }
-        ]
+        ],
+        "cta": "Ride the route",
+        "short": "Haltestellung",
+        "term": null,
+        "line": {
+          "text": "Waiting was never this exciting.",
+          "icon": "bus"
+        }
       },
       "layout": "C",
       "fanImages": [
@@ -2030,7 +2306,20 @@
             "en": "Enemy sprites"
           }
         }
-      ]
+      ],
+      "categories": [
+        "spiele"
+      ],
+      "doodles": {
+        "main": [
+          "haltestellen-schild",
+          "bus"
+        ],
+        "detail": [
+          "sanduhr-wartezeit",
+          "strassenraster-mit-pin"
+        ]
+      }
     },
     {
       "id": "vr-museum",
@@ -2113,7 +2402,14 @@
             "src": "images/vp2-mockups.png",
             "caption": "UI Mockups (Figma)"
           }
-        ]
+        ],
+        "cta": "Ausstellung betreten",
+        "short": "VR-Museum",
+        "term": {
+          "text": "immersiven",
+          "word": "Immersion",
+          "def": "Das Gefühl, ganz in eine (virtuelle) Umgebung einzutauchen."
+        }
       },
       "en": {
         "title": "Information Visualisation in a VR Museum",
@@ -2189,7 +2485,14 @@
             "src": "images/vp2-mockups.png",
             "caption": "UI mockups (Figma)"
           }
-        ]
+        ],
+        "cta": "Enter the exhibition",
+        "short": "VR museum",
+        "term": {
+          "text": "immersive",
+          "word": "Immersion",
+          "def": "The feeling of being fully absorbed in a (virtual) environment."
+        }
       },
       "layout": "A",
       "fanImages": [
@@ -2230,7 +2533,21 @@
             "en": "Information cues"
           }
         }
-      ]
+      ],
+      "categories": [
+        "xr",
+        "lernen"
+      ],
+      "doodles": {
+        "main": [
+          "museumsfassade",
+          "gerahmtes-diagramm"
+        ],
+        "detail": [
+          "tortendiagramm",
+          "eintrittskarte"
+        ]
+      }
     },
     {
       "id": "vr-angeln",
@@ -2298,7 +2615,14 @@
             "src": "images/cr-screen-4.png",
             "caption": "Interaktion an Bord"
           }
-        ]
+        ],
+        "cta": "Gewässer erkunden",
+        "short": "VR-Angeln",
+        "term": null,
+        "line": {
+          "text": "Petri Heil!",
+          "icon": "fish"
+        }
       },
       "en": {
         "title": "VR Fishing Simulator with Physics-Based Gesture Control",
@@ -2359,7 +2683,14 @@
             "src": "images/cr-screen-4.png",
             "caption": "Interaction on board"
           }
-        ]
+        ],
+        "cta": "Explore the waters",
+        "short": "VR fishing",
+        "term": null,
+        "line": {
+          "text": "Tight lines!",
+          "icon": "fish"
+        }
       },
       "layout": "C",
       "productImages": [
@@ -2407,7 +2738,21 @@
             "en": "Steering the fishing boat"
           }
         }
-      ]
+      ],
+      "categories": [
+        "xr",
+        "spiele"
+      ],
+      "doodles": {
+        "main": [
+          "fisch",
+          "rute-mit-pose"
+        ],
+        "detail": [
+          "angelhaken",
+          "boot"
+        ]
+      }
     },
     {
       "id": "luebactive",
@@ -2465,7 +2810,14 @@
         "awards": [
           "2. Platz EMI-Award"
         ],
-        "iteration": []
+        "iteration": [],
+        "cta": "Route erlaufen",
+        "short": "Lübactive",
+        "term": {
+          "text": "Gamifiziertes",
+          "word": "Gamification",
+          "def": "Die Vorteile spielerischer Elemente wie Ziele, Punkte, Abzeichen oder Ranglisten in spielfremden Kontexten nutzen."
+        }
       },
       "en": {
         "title": "Lübactive – A Sports App for Moving Through and Exploring Lübeck",
@@ -2516,7 +2868,14 @@
         "awards": [
           "2nd place, EMI Award"
         ],
-        "iteration": []
+        "iteration": [],
+        "cta": "Run the route",
+        "short": "Lübactive",
+        "term": {
+          "text": "gamified",
+          "word": "Gamification",
+          "def": "Using the benefits of playful elements such as goals, points, badges or leaderboards in non-game contexts."
+        }
       },
       "layout": "A",
       "productImages": [
@@ -2564,7 +2923,21 @@
             "en": "Gamification mechanics"
           }
         }
-      ]
+      ],
+      "categories": [
+        "mobile",
+        "spiele"
+      ],
+      "doodles": {
+        "main": [
+          "stadttor",
+          "laufschuh"
+        ],
+        "detail": [
+          "herz-mit-puls",
+          "medaille"
+        ]
+      }
     },
     {
       "id": "keltis",
@@ -2618,7 +2991,13 @@
         "finding": "Eine strikte MVC-Trennung hält das Regelwerk stabil, während die Darstellung frei austauschbar bleibt.",
         "evidence": [],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Regelwerk aufdecken",
+        "short": "Keltis",
+        "line": {
+          "text": "Regelwerk? Komplett gelesen.",
+          "icon": "cards"
+        }
       },
       "en": {
         "title": "Adapting the Board Game “Keltis” as a Computer Game",
@@ -2665,9 +3044,28 @@
         "finding": "A strict MVC separation keeps the rule set stable while the presentation layer stays freely interchangeable.",
         "evidence": [],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Reveal the rules",
+        "short": "Keltis",
+        "line": {
+          "text": "The rulebook? Read it all.",
+          "icon": "cards"
+        }
       },
-      "layout": "C"
+      "layout": "C",
+      "categories": [
+        "spiele"
+      ],
+      "doodles": {
+        "main": [
+          "kartenfaecher",
+          "keltische-spirale"
+        ],
+        "detail": [
+          "spielfeld-pfad",
+          "krone-sieg"
+        ]
+      }
     },
     {
       "id": "raumfindung-app",
@@ -2758,7 +3156,14 @@
           }
         ],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Wege abkürzen",
+        "short": "Uni-Wege",
+        "term": {
+          "text": "Work Reengineering",
+          "word": "Work Reengineering",
+          "def": "Arbeitsabläufe grundlegend analysieren und neu gestalten, statt sie nur zu digitalisieren."
+        }
       },
       "en": {
         "title": "Shorter Paths Through University Life – Navigating University Structures Efficiently",
@@ -2842,7 +3247,14 @@
           }
         ],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Take the shortcut",
+        "short": "Campus routes",
+        "term": {
+          "text": "work reengineering",
+          "word": "Work reengineering",
+          "def": "Analysing and redesigning workflows from the ground up instead of merely digitising them."
+        }
       },
       "layout": "A",
       "productImages": [
@@ -2853,7 +3265,20 @@
             "en": "Illustrative image"
           }
         }
-      ]
+      ],
+      "categories": [
+        "mobile"
+      ],
+      "doodles": {
+        "main": [
+          "umweg-vs-abkuerzung",
+          "stundenplan"
+        ],
+        "detail": [
+          "lageplan-mit-pins",
+          "gesparte-zeit"
+        ]
+      }
     },
     {
       "id": "veranstaltungs-app",
@@ -2937,7 +3362,9 @@
           }
         ],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Gästeliste öffnen",
+        "short": "Event-App"
       },
       "en": {
         "title": "Concept and Prototype of a Social App for Joint Event Planning",
@@ -3014,7 +3441,9 @@
           }
         ],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Open the guest list",
+        "short": "Event app"
       },
       "layout": "A",
       "productImages": [
@@ -3025,7 +3454,20 @@
             "en": "Illustrative image"
           }
         }
-      ]
+      ],
+      "categories": [
+        "mobile"
+      ],
+      "doodles": {
+        "main": [
+          "luftballons",
+          "partyhut-konfetti"
+        ],
+        "detail": [
+          "torte",
+          "kalender-mit-herz"
+        ]
+      }
     },
     {
       "id": "fallstudie-af447",
@@ -3053,7 +3495,8 @@
           },
           {
             "label": "Datenbasis",
-            "value": "BEA-Abschlussbericht (2012)"
+            "value": "BEA-Abschlussbericht (2012)",
+            "url": "https://www.faa.gov/sites/faa.gov/files/AirFrance447_BEA.pdf"
           }
         ],
         "role": "Vollständiger Prozess: Ereignis-, Arbeitssystem-, technische und Risikoanalyse sowie Verbesserungsvorschläge",
@@ -3108,7 +3551,9 @@
           }
         ],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Hergang nachvollziehen",
+        "short": "AF447-Analyse"
       },
       "en": {
         "title": "Safety-Critical Interface Design – In-Depth Analysis and Improvements",
@@ -3129,7 +3574,8 @@
           },
           {
             "label": "Data basis",
-            "value": "BEA final report (2012)"
+            "value": "BEA final report (2012)",
+            "url": "https://www.faa.gov/sites/faa.gov/files/AirFrance447_BEA.pdf"
           }
         ],
         "role": "Full process: event, work system, technical and risk analysis, plus improvement proposals",
@@ -3184,7 +3630,9 @@
           }
         ],
         "awards": [],
-        "iteration": []
+        "iteration": [],
+        "cta": "Trace the sequence",
+        "short": "AF447 analysis"
       },
       "layout": "A",
       "productImages": [
@@ -3195,7 +3643,20 @@
             "en": "Illustrative image"
           }
         }
-      ]
+      ],
+      "categories": [
+        "ki"
+      ],
+      "doodles": {
+        "main": [
+          "kuenstlicher-horizont",
+          "flugzeug-im-reiseflug"
+        ],
+        "detail": [
+          "pruefliste",
+          "daten-unter-der-lupe"
+        ]
+      }
     },
     {
       "id": "paper-chi-2027",
@@ -3211,15 +3672,51 @@
         "title": "Iterative Development of a Framework and Design Considerations for Cross-Reality Transitional Interfaces with Researchers and Professional Designers",
         "tag": "Paper",
         "kind": "Konferenzbeitrag · CHI 2027",
-        "teaser": "Forschungspapier zur Konsolidierung und empirischen Erarbeitung eines Drei-Phasen-Frameworks und konkreter Designüberlegungen für Cross-Reality-Übergänge."
+        "teaser": "Forschungspapier zur Konsolidierung und empirischen Erarbeitung eines Drei-Phasen-Frameworks und konkreter Designüberlegungen für Cross-Reality-Übergänge.",
+        "cta": "Phasen durchlaufen",
+        "short": "CR-Framework (CHI)",
+        "term": {
+          "text": "Cross-Reality-Übergänge",
+          "word": "Cross-Reality-Übergang",
+          "def": "Der Wechsel zwischen realer Umgebung, Augmented und Virtual Reality, etwa beim Auf- oder Absetzen einer VR-Brille."
+        },
+        "line": {
+          "text": "Gerade in Begutachtung. Daumen drücken!",
+          "icon": "clover"
+        }
       },
       "en": {
         "title": "Iterative Development of a Framework and Design Considerations for Cross-Reality Transitional Interfaces with Researchers and Professional Designers",
         "tag": "Paper",
         "kind": "Conference paper · CHI 2027",
-        "teaser": "A research paper consolidating and empirically developing a three-phase framework and concrete design considerations for cross-reality transitions."
+        "teaser": "A research paper consolidating and empirically developing a three-phase framework and concrete design considerations for cross-reality transitions.",
+        "cta": "Walk the phases",
+        "short": "CR framework (CHI)",
+        "term": {
+          "text": "cross-reality transitions",
+          "word": "Cross-reality transition",
+          "def": "The switch between the real environment, augmented and virtual reality, for instance when putting on or taking off a VR headset."
+        },
+        "line": {
+          "text": "Under review right now. Fingers crossed!",
+          "icon": "clover"
+        }
       },
-      "layout": "B"
+      "layout": "B",
+      "categories": [
+        "xr",
+        "forschung"
+      ],
+      "doodles": {
+        "main": [
+          "drei-phasen",
+          "iterationsschleife"
+        ],
+        "detail": [
+          "forschung-design",
+          "ablaufdiagramm"
+        ]
+      }
     }
   ]
 }

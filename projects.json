@@ -398,7 +398,7 @@
       "text": "#f4ece4",
       "accent": "#c98a5e",
       "order": 2,
-      "cover": "images/nordichi-1.webp",
+      "cover": "images/nordichi-1.png",
       "gallery": [],
       "de": {
         "title": "A Qualitative User Study Investigating Designs to Reduce User Challenges in Cross-Reality Transitional Interfaces",
@@ -3674,7 +3674,7 @@
         "kind": "Konferenzbeitrag · CHI 2027",
         "teaser": "Forschungspapier zur Konsolidierung und empirischen Erarbeitung eines Drei-Phasen-Frameworks und konkreter Designüberlegungen für Cross-Reality-Übergänge.",
         "cta": "Phasen durchlaufen",
-        "short": "CR-Framework (CHI)",
+        "short": "XR-Framework (CHI)",
         "term": {
           "text": "Cross-Reality-Übergänge",
           "word": "Cross-Reality-Übergang",
@@ -3691,7 +3691,7 @@
         "kind": "Conference paper · CHI 2027",
         "teaser": "A research paper consolidating and empirically developing a three-phase framework and concrete design considerations for cross-reality transitions.",
         "cta": "Walk the phases",
-        "short": "CR framework (CHI)",
+        "short": "XR framework (CHI)",
         "term": {
           "text": "cross-reality transitions",
           "word": "Cross-reality transition",

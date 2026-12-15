@@ -57,10 +57,357 @@
   },
   "items": [
     {
+      "id": "fallstudie-check24",
+      "type": "project",
+      "color": "#2F46D4",
+      "order": 1,
+      "cover": "images/check24-cover.webp",
+      "gallery": [],
+      "de": {
+        "title": "ChatGPT statt CHECK24? – Produktanalyse und Verbesserungen",
+        "tag": "Product Case",
+        "kind": "Product Case",
+        "team": "Solo",
+        "scope": "Product-Manager-Perspektive von der Analyse bis zur Neukonzeption: User Profiles, Aufgaben- und Funnel-Analyse, Problem- und Lösungspriorisierung, Verbes\u00ADse\u00ADrungs\u00ADvorschläge",
+        "teaser": "Wo Kunden zwischen 80+ Krankenhaus-Zusatzversicherungen die Orientierung verlieren und welche Änderungen CHECK24 priorisieren sollte.",
+        "problem": "Versicherungskunden müssen dutzende Tarife im Kopf gegeneinander abwägen, ohne dass immer klar ist, worauf es ankommt. Der KI-Assistent »Sophie« steht dabei neben dem Produkt, statt im Geschehen eingebunden zu sein, und die Kunden drohen zu ChatGPT abzuwandern.",
+        "method": "Gespräche (N = 5) als Basis für vier User Profiles, Hierarchical Task Analysis und Funnel-Analyse des Status quo auf Desktop und Mobile. Priorisierung von vier Problemclustern, KI-gestützte Exploration nach dem 20-60-20-Prinzip (rund 100 Ideen) und Lösungspriorisierung per RICE-Framework.",
+        "result": "Vier priorisierte Verbesserungsvorschläge entlang des Nutzerprozesses (bisher fehlende Bedarfsabfrage in Alltagssprache, tiefere KI-Einbindung, Vergleichserleichterung und Reduktion von Visual Clutter).",
+        "citation": "",
+        "links": [],
+        "metaBar": [
+          {
+            "label": "Team",
+            "value": "Solo"
+          },
+          {
+            "label": "Zielgruppe",
+            "value": "Potenzielle Versicherungskunden"
+          }
+        ],
+        "role": "Product-Manager-Perspektive von der Analyse bis zur Neukonzeption: User Profiles, Aufgaben- und Funnel-Analyse, Problem- und Lösungspriorisierung, Verbes\u00ADse\u00ADrungs\u00ADvorschläge",
+        "goal": "Optimierbare Stellen im User Funnel von CHECK24 finden (Mobile, Desktop, Chatbot) und in priorisierte Verbes\u00ADse\u00ADrungs\u00ADvorschläge übersetzen, die Kundenmehrwert schaffen und die Conversion Rate erhöhen.",
+        "process": [
+          {
+            "label": "Verstehen & Analyse",
+            "note": "User Profiles, HTA, User Funnel"
+          },
+          {
+            "label": "Priorisierung Probleme",
+            "note": "4 Problemcluster"
+          },
+          {
+            "label": "Exploration",
+            "note": "100 Ideen (Low- & Medium-Fidelity)"
+          },
+          {
+            "label": "Priorisierung Lösungen",
+            "note": "4 High-Fidelity-Vorschläge"
+          }
+        ],
+        "processText": "Zweifache Priorisierung: erst Problemcluster aus Analyse und Funnel, dann Lösungen per RICE-Framework; dazwischen eine KI-gestützte Exploration nach dem 20-60-20-Prinzip",
+        "methods": [
+          "Gespräche",
+          "User Profiles",
+          "Erwartungs- und Konfliktanalyse",
+          "Hierarchical Task Analysis (HTA)",
+          "Status-quo-Analyse",
+          "20-60-20 AI Framework",
+          "GenAI-Prototyping",
+          "Low-Fidelity Sketching",
+          "Medium-Fidelity Mockups",
+          "High-Fidelity Prototyping",
+          "RICE",
+          "Six Thinking Hats (de Bono)"
+        ],
+        "sample": "",
+        "architecture": "",
+        "outcome": "Vier Verbesserungsvorschläge entlang des Nutzerprozesses: bisher fehlende Bedarfsabfrage in Alltagssprache, tiefere KI-Einbindung, Vergleichserleichterung und Reduktion von Visual Clutter.",
+        "finding": "Im Kontext eingebundene KI kann zusammen mit der richtigen Mensch-KI-Inter\u00ADak\u00ADtion die Stärken von ChatGPT (Bedarf abfragen, erklären, zusammenfassen) und jene von CHECK24 (Live-Tarife, Abschluss, Haftung, Kundenkonto) kombinieren, um wettbewerbsfähig zu bleiben.",
+        "evidence": [
+          {
+            "value": "N = 5",
+            "label": "Gespräche mit Nutzern"
+          },
+          {
+            "value": "27",
+            "label": "analysierte Screens"
+          },
+          {
+            "value": "4",
+            "label": "Problemcluster"
+          },
+          {
+            "value": "100 → 4",
+            "label": "Ideen vs. priorisierte Lösungen"
+          }
+        ],
+        "awards": [],
+        "iteration": [
+          {
+            "src": "images/check24-sketches.png",
+            "caption": "Low Fidelity: Sketches"
+          },
+          {
+            "src": "images/check24-mockups.png",
+            "caption": "Medium Fidelity: Mockups"
+          },
+          {
+            "src": "images/check24-details.png",
+            "caption": "High Fidelity: Details"
+          }
+        ],
+        "cta": "Vergleich starten",
+        "short": "CHECK24-Analyse",
+        "line": {
+          "text": "",
+          "icon": "search"
+        },
+        "term": null,
+        "methodDefs": {
+          "RICE": "Reach, Impact, Confidence, Effort – 4 Faktoren zur Priorisierung"
+        },
+        "processTerm": {
+          "text": "RICE-Framework",
+          "word": "RICE-Framework",
+          "def": "Reach, Impact, Confidence, Effort – 4 Faktoren zur Priorisierung"
+        }
+      },
+      "en": {
+        "title": "ChatGPT Instead of CHECK24? – Product Analysis and Improvements",
+        "tag": "Product Case",
+        "kind": "Product Case",
+        "team": "Solo",
+        "scope": "Product manager perspective from analysis to redesign concept: user profiles, task and funnel analysis, problem and solution prioritisation, improvement proposals",
+        "teaser": "Where customers lose their bearings among 80+ supplementary hospital insurance plans, and which changes CHECK24 should prioritise.",
+        "problem": "Insurance customers have to weigh dozens of plans against each other in their heads, when it is not always clear what matters. Meanwhile the AI assistant “Sophie” sits beside the product instead of being built into the flow, and customers risk drifting off to ChatGPT.",
+        "method": "Conversations (N = 5) as the basis for four user profiles, a hierarchical task analysis and a funnel analysis of the status quo on desktop and mobile. Prioritisation of four problem clusters, AI-assisted exploration following the 20-60-20 principle (around 100 ideas), and solution prioritisation with the RICE framework.",
+        "result": "Four prioritised improvement proposals along the user journey (a previously missing needs check in everyday language, deeper AI integration, easier comparison and less visual clutter).",
+        "citation": "",
+        "links": [],
+        "metaBar": [
+          {
+            "label": "Team",
+            "value": "Solo"
+          },
+          {
+            "label": "Audience",
+            "value": "Prospective insurance customers"
+          }
+        ],
+        "role": "Product manager perspective from analysis to redesign concept: user profiles, task and funnel analysis, problem and solution prioritisation, improvement proposals",
+        "goal": "Find the improvable points in CHECK24’s user funnel (mobile, desktop, chatbot) and turn them into prioritised improvement proposals that create customer value and increase the conversion rate.",
+        "process": [
+          {
+            "label": "Understand & analyse",
+            "note": "user profiles, HTA, user funnel"
+          },
+          {
+            "label": "Prioritising problems",
+            "note": "4 problem clusters"
+          },
+          {
+            "label": "Exploration",
+            "note": "100 ideas (low & medium fidelity)"
+          },
+          {
+            "label": "Prioritising solutions",
+            "note": "4 high-fidelity proposals"
+          }
+        ],
+        "processText": "Two rounds of prioritisation: problem clusters first, drawn from the analysis and the funnel, then solutions with the RICE framework; in between, an AI-assisted exploration following the 20-60-20 principle",
+        "methods": [
+          "Conversations",
+          "User profiles",
+          "Expectation and conflict analysis",
+          "Hierarchical task analysis (HTA)",
+          "Status quo analysis",
+          "20-60-20 AI framework",
+          "GenAI prototyping",
+          "Low-fidelity sketching",
+          "Medium-fidelity mockups",
+          "High-fidelity prototyping",
+          "RICE",
+          "Six Thinking Hats (de Bono)"
+        ],
+        "sample": "",
+        "architecture": "",
+        "outcome": "Four improvement proposals along the user journey: a previously missing needs check in everyday language, deeper AI integration, easier comparison and less visual clutter.",
+        "finding": "Embedded in context and paired with the right human-AI interaction, AI can combine the strengths of ChatGPT (asking about needs, explaining, summarising) with those of CHECK24 (live plans, sign-up, liability, customer account) to stay competitive.",
+        "evidence": [
+          {
+            "value": "N = 5",
+            "label": "Conversations"
+          },
+          {
+            "value": "27",
+            "label": "screens analysed"
+          },
+          {
+            "value": "4",
+            "label": "problem clusters"
+          },
+          {
+            "value": "100 → 4",
+            "label": "ideas vs. prioritised solutions"
+          }
+        ],
+        "awards": [],
+        "iteration": [
+          {
+            "src": "images/check24-sketches.png",
+            "caption": "Low fidelity: sketches"
+          },
+          {
+            "src": "images/check24-mockups.png",
+            "caption": "Medium fidelity: mockups"
+          },
+          {
+            "src": "images/check24-details.png",
+            "caption": "High fidelity: details"
+          }
+        ],
+        "cta": "Start the comparison",
+        "short": "CHECK24 analysis",
+        "line": {
+          "text": "",
+          "icon": "search"
+        },
+        "term": null,
+        "methodDefs": {
+          "RICE": "Reach, Impact, Confidence, Effort – 4 factors for prioritisation"
+        },
+        "processTerm": {
+          "text": "RICE framework",
+          "word": "RICE framework",
+          "def": "Reach, Impact, Confidence, Effort – 4 factors for prioritisation"
+        }
+      },
+      "layout": "A",
+      "productImages": [
+        {
+          "src": "images/check24-cover.webp",
+          "caption": {
+            "de": "Ergebnisseite nun mit klaren Hierarchieebenen gegen Information Overload",
+            "en": "Results page, now with clear levels of hierarchy to counter information overload"
+          }
+        },
+        {
+          "src": "images/check24-bedarfsabfrage.webp",
+          "caption": {
+            "de": "Bisher fehlende Bedarfsbestimmung nun zum Beginn des Nutzerprozesses (optional, entspricht Nutzersegmenten und ihrem Vokabular)",
+            "en": "Previously missing needs check, now at the start of the user journey (optional, matches user segments and their vocabulary)"
+          }
+        },
+        {
+          "src": "images/check24-tariffrage.webp",
+          "caption": {
+            "de": "KI beantwortet Fragen direkt im Tarif",
+            "en": "AI answers questions right inside the plan"
+          }
+        },
+        {
+          "src": "images/check24-unterschiede.webp",
+          "caption": {
+            "de": "Neue Option »Nur Unterschiede anzeigen«, ergänzt um KI-Zusammenfassung",
+            "en": "New “Show differences only” option, complemented by an AI summary"
+          }
+        },
+        {
+          "src": "images/check24-vergleich.webp",
+          "caption": {
+            "de": "Vergleichserleichterung: aktuell vs. Vorschlag",
+            "en": "Easier comparison: current vs. proposal"
+          }
+        },
+        {
+          "src": "images/check24-bedarf.webp",
+          "caption": {
+            "de": "Bedarfsermittlung: aktuell vs. Vorschlag",
+            "en": "Needs assessment: current vs. proposal"
+          }
+        },
+        {
+          "src": "images/check24-clutter.webp",
+          "caption": {
+            "de": "Reduktion Visual Clutter (Desktop): aktuell vs. Vorschlag",
+            "en": "Less visual clutter (desktop): current vs. proposal"
+          }
+        },
+        {
+          "src": "images/check24-sophie.webp",
+          "caption": {
+            "de": "Sophie in den Antragsfragen: aktuell vs. Vorschlag",
+            "en": "Sophie in the application questions: current vs. proposal"
+          }
+        }
+      ],
+      "fanImages": [
+        {
+          "src": "images/check24-bedarfsabfrage.webp",
+          "caption": {
+            "de": "Bisher fehlende Bedarfsbestimmung nun zum Beginn des Nutzerprozesses (optional, entspricht Nutzersegmenten und ihrem Vokabular)",
+            "en": "Previously missing needs check, now at the start of the user journey (optional, matches user segments and their vocabulary)"
+          }
+        },
+        {
+          "src": "images/check24-tariffrage.webp",
+          "caption": {
+            "de": "KI beantwortet Fragen direkt im Tarif",
+            "en": "AI answers questions right inside the plan"
+          }
+        }
+      ],
+      "evidenceImages": [
+        {
+          "src": "images/check24-hta.webp",
+          "caption": {
+            "de": "Hierarchical Task Analysis",
+            "en": "Hierarchical task analysis"
+          }
+        },
+        {
+          "src": "images/check24-funnel.webp",
+          "caption": {
+            "de": "User Funnel: Status quo (Desktop & Mobile)",
+            "en": "User funnel: status quo (desktop & mobile)"
+          }
+        },
+        {
+          "src": "images/check24-rice.webp",
+          "caption": {
+            "de": "RICE-Priorisierung",
+            "en": "RICE prioritisation"
+          }
+        },
+        {
+          "src": "images/check24-ki-chance.webp",
+          "caption": {
+            "de": "KI: Gefahr und Chance",
+            "en": "AI: risk and opportunity"
+          }
+        }
+      ],
+      "categories": [
+        "ki",
+        "mobile"
+      ],
+      "doodles": {
+        "main": [
+          "vergleichs-waage",
+          "krankenhausbett"
+        ],
+        "detail": [
+          "sprechblase-ki",
+          "rice-formel"
+        ]
+      }
+    },
+    {
       "id": "lehrplattform-guidelines",
       "type": "project",
       "color": "#9140a5",
-      "order": 1,
+      "order": 2,
       "cover": "images/ba-app.webp",
       "gallery": [],
       "de": {
@@ -185,6 +532,10 @@
         ],
         "cta": "Lektion erkunden",
         "short": "Lehrplattform UX/KI",
+        "line": {
+          "text": "",
+          "icon": "glasses"
+        },
         "term": {
           "text": "Mediendidaktisches",
           "word": "Mediendidaktik",
@@ -313,6 +664,10 @@
         ],
         "cta": "Explore the lesson",
         "short": "UX/AI learning platform",
+        "line": {
+          "text": "",
+          "icon": "glasses"
+        },
         "term": {
           "text": "media-didactic",
           "word": "Media didactics",
@@ -397,7 +752,7 @@
       "color": "#3a3330",
       "text": "#f4ece4",
       "accent": "#c98a5e",
-      "order": 2,
+      "order": 3,
       "cover": "images/nordichi-1.webp",
       "gallery": [],
       "de": {
@@ -453,8 +808,8 @@
         ],
         "awards": [],
         "iteration": [],
-        "cta": "Übergänge erkunden",
-        "short": "Cross-Reality-Feldstudie",
+        "cta": "In VR eintauchen",
+        "short": "CR-Feldstudie (NordiCHI)",
         "term": {
           "text": "AR & VR",
           "word": "AR & VR",
@@ -518,8 +873,8 @@
         ],
         "awards": [],
         "iteration": [],
-        "cta": "Explore the transitions",
-        "short": "Cross-reality field study",
+        "cta": "Dive into VR",
+        "short": "CR field study (NordiCHI)",
         "term": {
           "text": "AR and VR",
           "word": "AR & VR",
@@ -550,7 +905,7 @@
       "id": "insulin-app",
       "type": "project",
       "color": "#0f7268",
-      "order": 3,
+      "order": 4,
       "cover": "images/ingpsy-2.webp",
       "gallery": [],
       "de": {
@@ -638,7 +993,11 @@
           }
         ],
         "cta": "Befund ansehen",
-        "short": "Insulin-App"
+        "short": "Insulin-App",
+        "line": {
+          "text": "",
+          "icon": "heart"
+        }
       },
       "en": {
         "title": "Concept and Prototype of an AI-Supported Insulin Dosing App",
@@ -725,7 +1084,11 @@
           }
         ],
         "cta": "Read the findings",
-        "short": "Insulin app"
+        "short": "Insulin app",
+        "line": {
+          "text": "",
+          "icon": "heart"
+        }
       },
       "layout": "A",
       "productImages": [
@@ -779,7 +1142,7 @@
       "id": "design-guidance-xr",
       "type": "project",
       "color": "#1565c0",
-      "order": 4,
+      "order": 5,
       "cover": "",
       "gallery": [],
       "de": {
@@ -853,7 +1216,11 @@
         "awards": [],
         "iteration": [],
         "cta": "Leitfaden aufschlagen",
-        "short": "Design Guidance (M.Sc.)",
+        "short": "CR Design Guidance",
+        "line": {
+          "text": "",
+          "icon": "star"
+        },
         "term": {
           "text": "Co-Design-Studie",
           "word": "Co-Design",
@@ -931,7 +1298,11 @@
         "awards": [],
         "iteration": [],
         "cta": "Open the guide",
-        "short": "Design guidance (M.Sc.)",
+        "short": "CR design guidance",
+        "line": {
+          "text": "",
+          "icon": "star"
+        },
         "term": {
           "text": "co-design study",
           "word": "Co-design",
@@ -958,7 +1329,7 @@
       "id": "automation-bias",
       "type": "project",
       "color": "#a81f56",
-      "order": 5,
+      "order": 6,
       "cover": "images/vp1-system-1-V2.webp",
       "gallery": [],
       "de": {
@@ -1059,6 +1430,10 @@
         "iteration": [],
         "cta": "Befunde prüfen",
         "short": "Automation Bias",
+        "line": {
+          "text": "»Wird schon stimmen.«",
+          "icon": "check"
+        },
         "term": {
           "text": "Automation Bias",
           "word": "Automation Bias",
@@ -1163,6 +1538,10 @@
         "iteration": [],
         "cta": "Check the findings",
         "short": "Automation bias",
+        "line": {
+          "text": "“It’s probably right.”",
+          "icon": "check"
+        },
         "term": {
           "text": "automation bias",
           "word": "Automation bias",
@@ -1229,7 +1608,7 @@
       "id": "lernvideo-transkript",
       "type": "project",
       "color": "#6a3fa0",
-      "order": 6,
+      "order": 7,
       "cover": "images/bpro-poster-1.webp",
       "gallery": [],
       "de": {
@@ -1326,6 +1705,10 @@
         ],
         "cta": "Kapitel öffnen",
         "short": "Lernvideos & Transkripte",
+        "line": {
+          "text": "»Ist das klausurrelevant?«",
+          "icon": "doc"
+        },
         "term": null
       },
       "en": {
@@ -1422,6 +1805,10 @@
         ],
         "cta": "Open the chapter",
         "short": "Lecture videos & transcripts",
+        "line": {
+          "text": "“Will this be on the exam?”",
+          "icon": "doc"
+        },
         "term": null
       },
       "layout": "A",
@@ -1491,7 +1878,7 @@
       "id": "nui-fotocollage",
       "type": "project",
       "color": "#2c68a4",
-      "order": 7,
+      "order": 8,
       "cover": "images/nui-poster-4.webp",
       "gallery": [],
       "de": {
@@ -1542,7 +1929,11 @@
         "awards": [],
         "iteration": [],
         "cta": "Gesten erkunden",
-        "short": "Cross-Device"
+        "short": "Cross-Device Interaktion",
+        "line": {
+          "text": "Einfach rüberwischen.",
+          "icon": "hand"
+        }
       },
       "en": {
         "title": "Seamless Cross-Device Collaboration Through Sensorimotor Metaphors",
@@ -1592,7 +1983,11 @@
         "awards": [],
         "iteration": [],
         "cta": "Explore the gestures",
-        "short": "Cross-device"
+        "short": "Cross-device interaction",
+        "line": {
+          "text": "Just swipe it over.",
+          "icon": "hand"
+        }
       },
       "layout": "A",
       "fanImages": [
@@ -1680,7 +2075,7 @@
       "id": "akku-guidelines",
       "type": "project",
       "color": "#7d1f3d",
-      "order": 8,
+      "order": 9,
       "cover": "images/motemci-poster-design.webp",
       "gallery": [],
       "layout": "A",
@@ -1760,6 +2155,10 @@
         "iteration": [],
         "cta": "Sparpotenzial entdecken",
         "short": "Energie-Guidelines",
+        "line": {
+          "text": "Noch 1 %? Keine Panik.",
+          "icon": "sun"
+        },
         "term": {
           "text": "Nudges",
           "word": "Nudge",
@@ -1842,6 +2241,10 @@
         "iteration": [],
         "cta": "Find the savings",
         "short": "Energy guidelines",
+        "line": {
+          "text": "1% left? Don’t panic.",
+          "icon": "sun"
+        },
         "term": {
           "text": "nudges",
           "word": "Nudge",
@@ -1875,7 +2278,7 @@
       "id": "mobtis-praktikum",
       "type": "internship",
       "color": "#8c2f1c",
-      "order": 9,
+      "order": 10,
       "cover": "images/mobtis-1.webp",
       "gallery": [],
       "de": {
@@ -1954,6 +2357,10 @@
         ],
         "cta": "Campus-Tag erleben",
         "short": "Campus-Prototyp",
+        "line": {
+          "text": "",
+          "icon": "glasses"
+        },
         "term": {
           "text": "AR und VR",
           "word": "AR & VR",
@@ -2036,6 +2443,10 @@
         ],
         "cta": "Live the campus day",
         "short": "Campus prototype",
+        "line": {
+          "text": "",
+          "icon": "glasses"
+        },
         "term": {
           "text": "AR and VR",
           "word": "AR & VR",
@@ -2093,7 +2504,7 @@
       "id": "haltestellung",
       "type": "project",
       "color": "#14576e",
-      "order": 10,
+      "order": 11,
       "cover": "images/haltestellung-2.webp",
       "gallery": [],
       "de": {
@@ -2325,7 +2736,7 @@
       "id": "vr-museum",
       "type": "project",
       "color": "#3d6b1b",
-      "order": 11,
+      "order": 12,
       "cover": "images/vp2-vr-1.webp",
       "gallery": [],
       "de": {
@@ -2405,6 +2816,10 @@
         ],
         "cta": "Ausstellung betreten",
         "short": "VR-Museum",
+        "line": {
+          "text": "",
+          "icon": "moon"
+        },
         "term": {
           "text": "immersiven",
           "word": "Immersion",
@@ -2488,6 +2903,10 @@
         ],
         "cta": "Enter the exhibition",
         "short": "VR museum",
+        "line": {
+          "text": "",
+          "icon": "moon"
+        },
         "term": {
           "text": "immersive",
           "word": "Immersion",
@@ -2553,7 +2972,7 @@
       "id": "vr-angeln",
       "type": "project",
       "color": "#2b6b4f",
-      "order": 12,
+      "order": 13,
       "cover": "images/cr-screen-1.webp",
       "gallery": [],
       "de": {
@@ -2620,7 +3039,7 @@
         "short": "VR-Angeln",
         "term": null,
         "line": {
-          "text": "Petri Heil!",
+          "text": "",
           "icon": "fish"
         }
       },
@@ -2688,7 +3107,7 @@
         "short": "VR fishing",
         "term": null,
         "line": {
-          "text": "Tight lines!",
+          "text": "",
           "icon": "fish"
         }
       },
@@ -2758,7 +3177,7 @@
       "id": "luebactive",
       "type": "project",
       "color": "#a36208",
-      "order": 13,
+      "order": 14,
       "cover": "images/luebactive-logo.webp",
       "gallery": [],
       "de": {
@@ -2811,8 +3230,12 @@
           "2. Platz EMI-Award"
         ],
         "iteration": [],
-        "cta": "Route erlaufen",
+        "cta": "Route ablaufen",
         "short": "Lübactive",
+        "line": {
+          "text": "Sightseeing im Laufschritt.",
+          "icon": "wind"
+        },
         "term": {
           "text": "Gamifiziertes",
           "word": "Gamification",
@@ -2871,6 +3294,10 @@
         "iteration": [],
         "cta": "Run the route",
         "short": "Lübactive",
+        "line": {
+          "text": "Sightseeing at a jog.",
+          "icon": "wind"
+        },
         "term": {
           "text": "gamified",
           "word": "Gamification",
@@ -2943,7 +3370,7 @@
       "id": "keltis",
       "type": "project",
       "color": "#3f4a8a",
-      "order": 14,
+      "order": 15,
       "cover": "",
       "gallery": [],
       "de": {
@@ -2992,10 +3419,10 @@
         "evidence": [],
         "awards": [],
         "iteration": [],
-        "cta": "Regelwerk aufdecken",
+        "cta": "Regelwerk aufschlagen",
         "short": "Keltis",
         "line": {
-          "text": "Regelwerk? Komplett gelesen.",
+          "text": "",
           "icon": "cards"
         }
       },
@@ -3045,10 +3472,10 @@
         "evidence": [],
         "awards": [],
         "iteration": [],
-        "cta": "Reveal the rules",
+        "cta": "Open the rulebook",
         "short": "Keltis",
         "line": {
-          "text": "The rulebook? Read it all.",
+          "text": "",
           "icon": "cards"
         }
       },
@@ -3071,7 +3498,7 @@
       "id": "raumfindung-app",
       "type": "project",
       "color": "#1d4972",
-      "order": 15,
+      "order": 16,
       "cover": "images/tijani-conceptual.webp",
       "gallery": [],
       "de": {
@@ -3159,6 +3586,10 @@
         "iteration": [],
         "cta": "Wege abkürzen",
         "short": "Uni-Wege",
+        "line": {
+          "text": "Für alle, die mal im falschen Kurs saßen.",
+          "icon": "arrow"
+        },
         "term": {
           "text": "Work Reengineering",
           "word": "Work Reengineering",
@@ -3250,6 +3681,10 @@
         "iteration": [],
         "cta": "Take the shortcut",
         "short": "Campus routes",
+        "line": {
+          "text": "For anyone who’s ever sat in the wrong class.",
+          "icon": "arrow"
+        },
         "term": {
           "text": "work reengineering",
           "word": "Work reengineering",
@@ -3284,7 +3719,7 @@
       "id": "veranstaltungs-app",
       "type": "project",
       "color": "#7a3b69",
-      "order": 16,
+      "order": 17,
       "cover": "images/ide-storyboard-planung.webp",
       "gallery": [],
       "de": {
@@ -3364,7 +3799,11 @@
         "awards": [],
         "iteration": [],
         "cta": "Gästeliste öffnen",
-        "short": "Event-App"
+        "short": "Event-App",
+        "line": {
+          "text": "»Wer kommt jetzt eigentlich alles?«",
+          "icon": "heart"
+        }
       },
       "en": {
         "title": "Concept and Prototype of a Social App for Joint Event Planning",
@@ -3443,7 +3882,11 @@
         "awards": [],
         "iteration": [],
         "cta": "Open the guest list",
-        "short": "Event app"
+        "short": "Event app",
+        "line": {
+          "text": "“So who’s actually coming?”",
+          "icon": "heart"
+        }
       },
       "layout": "A",
       "productImages": [
@@ -3473,7 +3916,7 @@
       "id": "fallstudie-af447",
       "type": "project",
       "color": "#6e5a2e",
-      "order": 17,
+      "order": 18,
       "cover": "images/airfrance-447-2.webp",
       "gallery": [],
       "de": {
@@ -3553,7 +3996,11 @@
         "awards": [],
         "iteration": [],
         "cta": "Hergang nachvollziehen",
-        "short": "AF447-Analyse"
+        "short": "AF447-Analyse",
+        "line": {
+          "text": "Gutes Design kann Leben retten.",
+          "icon": "doc"
+        }
       },
       "en": {
         "title": "Safety-Critical Interface Design – In-Depth Analysis and Improvements",
@@ -3632,7 +4079,11 @@
         "awards": [],
         "iteration": [],
         "cta": "Trace the sequence",
-        "short": "AF447 analysis"
+        "short": "AF447 analysis",
+        "line": {
+          "text": "Good design can save lives.",
+          "icon": "doc"
+        }
       },
       "layout": "A",
       "productImages": [
@@ -3664,7 +4115,7 @@
       "color": "#2e2d2b",
       "text": "#f4ece4",
       "accent": "#c98a5e",
-      "order": 18,
+      "order": 19,
       "locked": true,
       "cover": "",
       "gallery": [],
@@ -3674,7 +4125,7 @@
         "kind": "Konferenzbeitrag · CHI 2027",
         "teaser": "Forschungspapier zur Konsolidierung und empirischen Erarbeitung eines Drei-Phasen-Frameworks und konkreter Designüberlegungen für Cross-Reality-Übergänge.",
         "cta": "Phasen durchlaufen",
-        "short": "XR-Framework (CHI)",
+        "short": "CR-Framework (CHI)",
         "term": {
           "text": "Cross-Reality-Übergänge",
           "word": "Cross-Reality-Übergang",
@@ -3691,7 +4142,7 @@
         "kind": "Conference paper · CHI 2027",
         "teaser": "A research paper consolidating and empirically developing a three-phase framework and concrete design considerations for cross-reality transitions.",
         "cta": "Walk the phases",
-        "short": "XR framework (CHI)",
+        "short": "CR framework (CHI)",
         "term": {
           "text": "cross-reality transitions",
           "word": "Cross-reality transition",

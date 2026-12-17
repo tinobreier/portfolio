@@ -3,7 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Breier Portfolio</title>
+<title>Tino Breier · Portfolio</title>
+<meta name="description" content="19 Projekte aus Design, Forschung und Entwicklung">
+<!-- preview of shared links; og:url and og:image need the full address: change both when the site moves -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tino Breier · Portfolio">
+<meta property="og:description" content="19 Projekte aus Design, Forschung und Entwicklung">
+<meta property="og:url" content="https://tinobreier.github.io/portfolio/">
+<meta property="og:image" content="https://tinobreier.github.io/portfolio/images/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tino Breier, Portfolio, mit drei Projektbildern und Doodles">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E %3Crect width='64' height='64' fill='%23141414'/%3E %3Cpath d='M17.91 50.4H33.44C41.74 50.4 46.09 46.08 46.09 40.25C46.09 34.79 42.19 31.53 38.04 31.33V30.96C41.82 30.12 44.66 27.43 44.66 23.06C44.66 17.55 40.58 13.6 32.51 13.6H17.91ZM25.44 44.2V34.22H32.16C35.94 34.22 38.34 36.45 38.34 39.53C38.34 42.32 36.38 44.2 31.96 44.2ZM25.44 29.06V19.75H31.54C35.07 19.75 37.03 21.58 37.03 24.27C37.03 27.23 34.63 29.06 31.39 29.06Z' fill='%23FFFFFF'/%3E%3C/svg%3E">
 <script src="./vendor/react.js"></script>
 <script src="./vendor/react-dom.js"></script>
@@ -5323,7 +5336,7 @@ var T = { slideMsg: 2400, detailMsg: 2400, instantMsg: 350, gap: 6000, del: 14, 
   fast: { del: 16, delN: 2, type: 26, typeN: 1, pause: 90 } /* ... and a bit quicker than usual: ms per step, characters per step */ };
 var BLANK = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
 var DATA = null;
-var SITE_TITLE = 'Breier Portfolio';
+var SITE_TITLE = 'Tino Breier · Portfolio';
 var FAVICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E %3Crect width='64' height='64' fill='%23141414'/%3E %3Cpath d='M17.91 50.4H33.44C41.74 50.4 46.09 46.08 46.09 40.25C46.09 34.79 42.19 31.53 38.04 31.33V30.96C41.82 30.12 44.66 27.43 44.66 23.06C44.66 17.55 40.58 13.6 32.51 13.6H17.91ZM25.44 44.2V34.22H32.16C35.94 34.22 38.34 36.45 38.34 39.53C38.34 42.32 36.38 44.2 31.96 44.2ZM25.44 29.06V19.75H31.54C35.07 19.75 37.03 21.58 37.03 24.27C37.03 27.23 34.63 29.06 31.39 29.06Z' fill='%23FFFFFF'/%3E%3C/svg%3E";
 function rgbOf(h) { h = String(h || '#888888').replace('#', ''); if (h.length === 3) h = h.split('').map(function (x) { return x + x; }).join(''); return [parseInt(h.slice(0, 2), 16), parseInt(h.slice(2, 4), 16), parseInt(h.slice(4, 6), 16)]; }
 function mixc(a, b, t) { return a.map(function (v, i) { return Math.round(v + (b[i] - v) * t); }); }

@@ -1164,7 +1164,7 @@
       "id": "design-guidance-xr",
       "type": "project",
       "color": "#1565c0",
-      "order": 7,
+      "order": 15,
       "cover": "",
       "gallery": [],
       "de": {
@@ -1190,7 +1190,7 @@
           },
           {
             "label": "Grundlage für",
-            "value": "Paper · CHI 2027 (in Begutachtung)",
+            "value": "Paper · CHI 2027 (angenommen)",
             "project": "paper-chi-2027"
           }
         ],
@@ -1272,7 +1272,7 @@
           },
           {
             "label": "Basis for",
-            "value": "Paper · CHI 2027 (under review)",
+            "value": "Paper · CHI 2027 (accepted)",
             "project": "paper-chi-2027"
           }
         ],
@@ -1900,7 +1900,7 @@
       "id": "nui-fotocollage",
       "type": "project",
       "color": "#2c68a4",
-      "order": 9,
+      "order": 8,
       "cover": "images/nui-poster-4.webp",
       "gallery": [],
       "de": {
@@ -2097,7 +2097,7 @@
       "id": "akku-guidelines",
       "type": "project",
       "color": "#7d1f3d",
-      "order": 11,
+      "order": 10,
       "cover": "images/motemci-poster-design.webp",
       "gallery": [],
       "layout": "A",
@@ -2758,7 +2758,7 @@
       "id": "vr-museum",
       "type": "project",
       "color": "#3d6b1b",
-      "order": 12,
+      "order": 11,
       "cover": "images/vp2-vr-1.webp",
       "gallery": [],
       "de": {
@@ -2994,7 +2994,7 @@
       "id": "vr-angeln",
       "type": "project",
       "color": "#2b6b4f",
-      "order": 15,
+      "order": 14,
       "cover": "images/cr-screen-1.webp",
       "gallery": [],
       "de": {
@@ -3520,7 +3520,7 @@
       "id": "raumfindung-app",
       "type": "project",
       "color": "#1d4972",
-      "order": 10,
+      "order": 9,
       "cover": "images/tijani-conceptual.webp",
       "gallery": [],
       "de": {
@@ -3741,7 +3741,7 @@
       "id": "veranstaltungs-app",
       "type": "project",
       "color": "#7a3b69",
-      "order": 14,
+      "order": 13,
       "cover": "images/ide-storyboard-planung.webp",
       "gallery": [],
       "de": {
@@ -3938,7 +3938,7 @@
       "id": "fallstudie-af447",
       "type": "project",
       "color": "#6e5a2e",
-      "order": 13,
+      "order": 12,
       "cover": "images/airfrance-447-2.webp",
       "gallery": [],
       "de": {
@@ -4137,7 +4137,7 @@
       "color": "#2e2d2b",
       "text": "#f4ece4",
       "accent": "#c98a5e",
-      "order": 8,
+      "order": 7,
       "locked": true,
       "cover": "",
       "gallery": [],
@@ -4154,7 +4154,7 @@
           "def": "Der Wechsel zwischen realer Umgebung, Augmented und Virtual Reality, etwa beim Auf- oder Absetzen einer VR-Brille."
         },
         "line": {
-          "text": "Gerade in Begutachtung. Daumen drücken!",
+          "text": "Angenommen! Danke fürs Daumendrücken.",
           "icon": "clover"
         }
       },
@@ -4171,7 +4171,7 @@
           "def": "The switch between the real environment, augmented and virtual reality, for instance when putting on or taking off a VR headset."
         },
         "line": {
-          "text": "Under review right now. Fingers crossed!",
+          "text": "Accepted! Thanks for keeping your fingers crossed.",
           "icon": "clover"
         }
       },

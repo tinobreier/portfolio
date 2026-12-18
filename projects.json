@@ -2538,7 +2538,7 @@
         "teaser": "Nutzung des echten Straßennetzes als Level-Layout, um Wartezeiten an Haltestellen vergnüglicher zu machen.",
         "problem": "Langes Warten auf den öffentlichen Nahverkehr ist selten ein Vergnügen.",
         "method": "Konzeption ineinandergreifender Game Loops für verschiedene Spielertypen sowie Designmaßnahmen für Motivation, Involviertheit, Aufmerksamkeitslenkung, Balancing, positiven Game Feel und Humor.",
-        "result": "Fertiges Mobile Game, ausgezeichnet mit dem 1. Platz des GameJams für die Kombination von Geodaten, Alltagssituationen und motivierenden Spielmechaniken.",
+        "result": "Fertiges Mobile Game, das Geodaten, Alltagssituationen und motivierende Spielmechaniken kombiniert. 1. Platz beim GameJam.",
         "citation": "",
         "links": [],
         "metaBar": [
@@ -2579,7 +2579,7 @@
         ],
         "sample": "",
         "architecture": "",
-        "outcome": "Komplettes Mobile Game, ausgezeichnet für die Kombination von Geodaten, Alltagssituationen und motivierenden Spielmechaniken.",
+        "outcome": "Komplettes Mobile Game, das Geodaten, Alltagssituationen und motivierende Spielmechaniken kombiniert.",
         "finding": "Alltägliche Wartezeit trägt ein Spiel, sobald die reale Umgebung selbst zum Level wird und die Game Loops verschiedene Spielertypen gleichzeitig bedienen.",
         "evidence": [],
         "awards": [
@@ -2620,7 +2620,7 @@
         "teaser": "Using the real street network as the level layout to make waiting at stops more enjoyable.",
         "problem": "Waiting a long time for public transport is rarely a pleasure.",
         "method": "Design of interlocking game loops for different player types, plus design measures for motivation, involvement, attention guidance, balancing, positive game feel and humour.",
-        "result": "A finished mobile game, awarded first place at the GameJam for its combination of geodata, everyday situations and motivating game mechanics.",
+        "result": "A finished mobile game that combines geodata, everyday situations and motivating game mechanics. First place at the GameJam.",
         "citation": "",
         "links": [],
         "metaBar": [
@@ -2661,7 +2661,7 @@
         ],
         "sample": "",
         "architecture": "",
-        "outcome": "A complete mobile game, awarded for its combination of geodata, everyday situations and motivating game mechanics.",
+        "outcome": "A complete mobile game that combines geodata, everyday situations and motivating game mechanics.",
         "finding": "Everyday waiting time carries a game once the real environment becomes the level and the game loops serve several player types at once.",
         "evidence": [],
         "awards": [
@@ -3393,7 +3393,7 @@
       "type": "project",
       "color": "#3f4a8a",
       "order": 16,
-      "cover": "",
+      "cover": "images/keltis-brettspiel.webp",
       "gallery": [],
       "de": {
         "title": "Adaption des Spiels »Keltis« als Computerspiel",
@@ -3502,6 +3502,15 @@
         }
       },
       "layout": "C",
+      "productImages": [
+        {
+          "src": "images/keltis-brettspiel.webp",
+          "caption": {
+            "de": "Das Brettspiel als Vorlage",
+            "en": "The original board game"
+          }
+        }
+      ],
       "categories": [
         "spiele"
       ],
